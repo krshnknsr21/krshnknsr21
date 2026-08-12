@@ -12,8 +12,7 @@
 
 - 🎓 M.S. in Computer Science at **Arizona State University** (GPA: 3.90), graduating May 2026
 - 🧠 Interested in **graph-based ML systems, distributed data pipelines, and LLM-powered applications**
-- 🔬 Currently working as a **Research Aide at ASU**, building data pipelines and automation workflows
-- 🏆 Published researcher — IEEE INCET 2023, "Planetary Structure Detection and Segmentation using Deep Learning"
+- 🏆 Published researcher : IEEE INCET 2023, "Planetary Structure Detection and Segmentation using Deep Learning"
 - 📍 Based in Tempe, AZ
 
 ---
