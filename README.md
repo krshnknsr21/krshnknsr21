@@ -65,15 +65,6 @@ CNN-based image classifier trained on 11,000+ satellite images with 93% accuracy
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=krshnknsr21&show_icons=true&theme=radical" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krshnknsr21&layout=compact&theme=radical" height="165">
-</p>
-
----
-
 ### 📫 Reach Me
 
 - **Email:** krishnakansara214@gmail.com
