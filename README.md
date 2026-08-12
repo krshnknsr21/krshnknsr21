@@ -70,5 +70,3 @@ CNN-based image classifier trained on 11,000+ satellite images with 93% accuracy
 - **Email:** krishnakansara214@gmail.com
 - **Phone:** 623-336-9566
 - **LinkedIn:** https://www.linkedin.com/in/krishnakansara214/
-
-<p align="center"><i>Open to Software Development / Machine Learning Engineer roles</i></p>
