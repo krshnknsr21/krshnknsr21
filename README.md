@@ -10,9 +10,11 @@
 
 ### 🚀 About Me
 
-- 🎓 M.S. in Computer Science at **Arizona State University** (GPA: 3.90), graduating May 2026
-- 🧠 Interested in **graph-based ML systems, distributed data pipelines, and LLM-powered applications**
-- 🏆 Published researcher : IEEE INCET 2023, "Planetary Structure Detection and Segmentation using Deep Learning"
+### Software Engineer | Backend & Data Systems | M.S. Computer Science @ ASU
+
+- 🛠️ SDE Intern at WaferWire Cloud Technologies: Node.js/TypeScript backend, Redis, PostgreSQL, REST APIs
+- 🧠 Interested in distributed systems, graph-based ML, and LLM-powered applications
+- 🏆 Published at IEEE INCET 2023: "Planetary Structure Detection and Segmentation using Deep Learning"
 - 📍 Based in Tempe, AZ
 
 ---
